@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Поддержка — Мои депозиты</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0E1216; color: #E6EBE8;
+    font-family: -apple-system, "SF Pro Text", system-ui, sans-serif; line-height: 1.6; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
+  .badge { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+  .icon { width: 56px; height: 56px; border-radius: 15px;
+    background: linear-gradient(145deg, #2E7D5B, #15422F); display: grid; place-items: center; }
+  h1 { font-size: 28px; letter-spacing: -0.5px; margin: 0 0 6px; }
+  h2 { font-size: 19px; margin: 34px 0 10px; color: #4FE08C; }
+  .sub { color: #8A938E; font-size: 15px; margin: 0; }
+  a { color: #4FE08C; }
+  .card { background: #161D24; border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px; padding: 18px 20px; margin: 14px 0; }
+  .q { font-weight: 600; color: #fff; margin: 0 0 4px; }
+  .a { color: #B8C2BD; margin: 0; font-size: 15px; }
+  .mail { display: inline-block; margin-top: 6px; background: #4FE08C; color: #06140D;
+    text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 12px; }
+  hr { border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 40px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="badge">
+    <div class="icon">
+      <svg width="30" height="30" viewBox="0 0 1024 1024" fill="none">
+        <g stroke="#fff" stroke-width="74" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M248 636 L452 432 L580 560 L776 364"/>
+          <path d="M648 364 H776 V492"/>
+        </g>
+        <circle cx="248" cy="636" r="30" fill="#fff"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Мои депозиты</h1>
+      <p class="sub">Поддержка приложения</p>
+    </div>
+  </div>
+
+  <p>«Мои депозиты» — приватный трекер банковских вкладов: общая сумма по всем счетам,
+  расчёт доходности и напоминания о датах закрытия. Все данные хранятся только на
+  вашем устройстве.</p>
+
+  <h2>Связаться с нами</h2>
+  <p>Вопрос, идея или нашли ошибку? Напишите — отвечаем в течение нескольких дней.</p>
+  <a class="mail" href="mailto:vkabzz@gmail.com?subject=Поддержка%20—%20Мои%20депозиты">vkabzz@gmail.com</a>
+
+  <h2>Частые вопросы</h2>
+  <div class="card">
+    <p class="q">Где хранятся мои данные?</p>
+    <p class="a">Только локально на вашем устройстве. Приложение не использует серверы,
+    аналитику и рекламу и работает офлайн.</p>
+  </div>
+  <div class="card">
+    <p class="q">Как защитить приложение кодом или Face ID?</p>
+    <p class="a">Настройки → «Безопасность» → включите «Код-пароль». При поддержке
+    биометрии появится переключатель входа по Face ID / Touch ID.</p>
+  </div>
+  <div class="card">
+    <p class="q">Как работают напоминания?</p>
+    <p class="a">Приложение само показывает локальные уведомления за день до закрытия
+    вклада (в 18:00) и в день закрытия (в 11:00). Разрешите уведомления при первом запуске.</p>
+  </div>
+  <div class="card">
+    <p class="q">Можно добавить банк, которого нет в списке?</p>
+    <p class="a">Да. При выборе банка нажмите «Добавить свой банк», укажите название и
+    цвет логотипа.</p>
+  </div>
+  <div class="card">
+    <p class="q">Как сменить тему оформления?</p>
+    <p class="a">Настройки → «Оформление»: Система, Светлая или Тёмная.</p>
+  </div>
+
+  <hr>
+  <p class="sub">Политика конфиденциальности: <a href="index.html">читать</a></p>
+</div>
+</body>
+</html>
